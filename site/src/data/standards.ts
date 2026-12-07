@@ -75,13 +75,14 @@ export const components: Component[] = [
     baseline: "Pinned in GC v1.2.0",
     scope: "Naming grammar, namespace identity, collision rules, and validation IDs.",
     summary: "Give repositories, governance records, tools, and runtime objects canonical names that remain legible across project boundaries.",
-    repo: "https://github.com/governancecommons/ons",
+    repo: "https://github.com/jj-ervin/ons",
     resources: [
-      { label: "v1.3.0 root schema", href: "https://github.com/governancecommons/ons/blob/v1.3.0/schemas/ons.schema.json" },
+      { label: "Historical v1.3.0 root schema", href: "https://github.com/jj-ervin/ons/blob/v1.3.0/schemas/ons.schema.json" },
+      { label: "Current v1.4.0 source at verified commit", href: "https://github.com/jj-ervin/ons/blob/574d4476c22ed8ed077715b596455bda67874da6/ons.yaml" },
     ],
     capabilities: ["Canonical casing and separator contracts", "Namespace roots and qualification authority", "Collision scope and registry semantics", "Stable validation rule identifiers"],
-    adoption: ["Pin ONS v1.3.0 or another explicitly selected release.", "Declare project namespace roots and collision scope.", "Record the exact validator and ruleset version used; current toolkit/release version alignment still needs reconciliation."],
-    conformance: "Automated ONS validation exists, but the current toolkit reports ONS v1.4.0 while the latest ONS repository release is v1.3.0. Do not use that mismatch as proof of v1.3.0 conformance.",
+    adoption: ["Pin the ONS revision or release actually tested; GC v1.2.0 historically pins v1.3.0.", "Declare project namespace roots and collision scope.", "Record the exact validator and ruleset revision used; independently verify any installed package."],
+    conformance: "The independent ONS source now declares v1.4.0 and GC SDK 0.2.1 source has been checked for all 13 casing domains. Published Python 0.2.0 and npm 0.1.1 are older artifacts; source alignment is not installed-package conformance.",
   },
   {
     slug: "agent-project-orchestrator",

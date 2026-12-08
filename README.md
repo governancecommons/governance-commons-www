@@ -1,6 +1,6 @@
 # Governance Commons Website
 
-Astro site for [governancecommons.org](https://governancecommons.org), the public home of the maintainer-led Governance Commons sociotechnical governance project. The site distinguishes released specifications, emerging work, evidence contracts, reference tooling, publication infrastructure, and maintainer coordination while preserving external authority and provenance.
+Astro site for [governancecommons.org](https://governancecommons.org), the public home of the maintainer-led Governance Commons initiative. It presents research, public explanations, discussion, and suggestions about human–AI governance. Protocols, practices, standards, and software linked here keep their own identities and authority; the site does not make them Governance Commons products.
 
 ## Repository Structure
 
@@ -12,13 +12,15 @@ This repository separates website source code from published content:
   Apache 2.0 with accompanying license text in their versioned directories.
   See [LICENSE.md](LICENSE.md) for the exact scope.
 
-## Public Components Represented
+## Independent Work Discussed
 
-- Released specifications: Agent Dossier, Agent Matrix, and Ontic Namespace Structure.
-- Reference-runtime candidate: Agent Project Orchestrator.
-- Emerging pre-release work: Agent Team Protocol.
-- Evidence contracts: Governance Record and ConformanceReport.
-- Reference tooling: GC Toolkit / Registry SDKs, validators, and CLIs.
+- Agent Dossier, Agent Matrix, and Ontic Namespace Structure have their own
+  specifications and release histories.
+- Agent Project Orchestrator, Agent Team Protocol, Governance Record,
+  ConformanceReport, and related tooling retain project-specific maturity and
+  publication decisions.
+- Historical Governance Commons release and package names remain documented for
+  compatibility, without defining a future software or standards family.
 
 The accepted RFC-0001 boundary remains inactive until gates G-1 through G-5 verify. The site must not describe Governance Commons as a certification authority or imply authority from ISO, NIST, IEEE, AAIF, or other external organizations.
 

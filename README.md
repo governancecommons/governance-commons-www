@@ -7,7 +7,10 @@ Astro site for [governancecommons.org](https://governancecommons.org), the publi
 This repository separates website source code from published content:
 
 - `site/` — Astro website code licensed under MIT (`site/LICENSE`).
-- `content/` — governance content and schema assets licensed under CC BY 4.0 (`content/LICENSE`).
+- `content/` — governance content licensed under CC BY 4.0 (`content/LICENSE`),
+  except the republished Agent Dossier v1.0.2 schema copies, which retain
+  Apache 2.0 with accompanying license text in their versioned directories.
+  See [LICENSE.md](LICENSE.md) for the exact scope.
 
 ## Public Components Represented
 

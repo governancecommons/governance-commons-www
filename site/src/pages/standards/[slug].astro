@@ -10,12 +10,13 @@ interface Props { component: Component; }
 const { component } = Astro.props;
 ---
 
-<BaseLayout title={`${component.name} | Governance Commons`} description={component.scope}>
+<BaseLayout title={`${component.name} | Related work at Governance Commons`} description={component.scope}>
   <section class="page-hero">
     <div class="page-title">
-      <p class="eyebrow">{component.category}</p>
+      <p class="eyebrow">Related work · {component.category}</p>
       <h1>{component.name}</h1>
       <p class="lede">{component.summary}</p>
+      <p>This is a discovery and discussion profile, not a Governance Commons product designation. The linked source repository records the current owner, releases, and compatibility claims; some historical assets still await an independent home.</p>
       <div class="meta-row"><span>{component.role}</span><span>v{component.version}</span><span>{component.maturity}</span><span>{component.license}</span></div>
     </div>
   </section>

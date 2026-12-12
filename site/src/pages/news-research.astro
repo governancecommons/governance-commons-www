@@ -1,0 +1,35 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const publicFeedEnabled = import.meta.env.PUBLIC_NEWS_RESEARCH_ENABLED === "true";
+---
+
+<BaseLayout title="News & Research | Governance Commons" description="Launch status for the upcoming Governance Commons News & Research feature.">
+  <section class="page-hero about-hero">
+    <div class="page-title">
+      <p class="eyebrow">Coming first · In development</p>
+      <h1>News &amp; Research</h1>
+      <p class="lede">Governance Commons is preparing a source-linked public stream about developments in AI governance. No articles are published here yet.</p>
+    </div>
+  </section>
+  <section class="section white" aria-labelledby="status-title">
+    <div class="section-heading">
+      <p class="eyebrow">Launch status</p>
+      <h2 id="status-title">Public feed: {publicFeedEnabled ? "pre-release verification" : "disabled"}</h2>
+      <p>The integration is disabled by default. It will remain unavailable until a human draft or candidate passes independent review of the exact revision, explicit approval by a different authorized person, verified release checks, immutable audit persistence, and public-field leakage checks.</p>
+    </div>
+    {publicFeedEnabled ? (
+      <div class="surface" role="status"><h3>Pre-release verification only</h3><p>The feature flag is enabled in this build, but no public feed is connected. A separate authorization is required before public enablement.</p></div>
+    ) : (
+      <div class="surface" role="status"><h3>Nothing to browse yet</h3><p>This page is a launch notice, not a news feed. It contains no invented or unapproved articles.</p></div>
+    )}
+  </section>
+  <section class="section" aria-labelledby="expect-title">
+    <div class="section-heading"><p class="eyebrow">What to expect</p><h2 id="expect-title">Source links, visible limits, and human review.</h2></div>
+    <div class="intro-grid">
+      <article class="surface"><h3>Source-linked</h3><p>Each item must identify the public sources that support it.</p></article>
+      <article class="surface"><h3>Independently reviewed</h3><p>The published revision must match the revision a different person reviewed and an authorized person approved.</p></article>
+      <article class="surface"><h3>Public-safe</h3><p>Only allowlisted public fields may leave the private editorial workspace.</p></article>
+    </div>
+  </section>
+</BaseLayout>
